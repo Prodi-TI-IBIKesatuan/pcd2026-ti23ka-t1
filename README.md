@@ -8,6 +8,16 @@ Proyek kelompok **Pengolahan Citra Digital 2026** · kelas `ti23ka` · topik **T
 
 Menemukan letak pelat nomor pada foto kendaraan di lingkungan nyata, lalu membaca karakternya. Anggota dan perannya ada di [ANGGOTA.yml](ANGGOTA.yml); cara kerja kelompok ada di [PANDUAN.md](PANDUAN.md).
 
+## Pembagian Tugas Terbaru
+
+- Nuryansyah Saputra Wiganda (@nuryansyahsw27):
+  Tahap 1 — Dataset dan Preprocessing;
+  Tahap 3 — Metode Modern.
+
+- Achmad Riyadh Semit (@riyadhsmit1):
+  Tahap 2 — Metode Klasik;
+  Tahap 4 — Evaluasi.
+
 ## Notebook
 
 | Notebook | Tahap | Isi | Buka |
