@@ -4,13 +4,7 @@ topik: t1
 anggota:
   - github: nuryansyahsw27
     nama: Nuryansyah
-    peran: data
+    peran: data, modern
   - github: riyadhsmit1
     nama: Riyadh
-    peran: klasik
-  - github: kautsarapp
-    nama: Kautsar
-    peran: modern
-  - github: Oscarmulya
-    nama: Oscar
-    peran: evaluasi
+    peran: klasik, evaluasi
